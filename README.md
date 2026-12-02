@@ -1,7 +1,6 @@
 # AMBER
 
-**Amber by Teresa.** Author: John Reiter (@caeca).
-Repo: [github.com/offchainthoughts/amber](https://github.com/offchainthoughts/amber).
+**Amber** Author: John Reiter
 
 Bank the expensive compute once, then carry it offline as a single file that can
 prove it is what it claims to be.
